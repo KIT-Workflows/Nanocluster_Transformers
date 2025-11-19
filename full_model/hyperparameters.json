@@ -1,0 +1,29 @@
+{
+  "cat_cardinalities": {
+    "atomic_number_1": 29,
+    "atomic_number_2": 31,
+    "OxidationStates_1": 18,
+    "StandardState_1": 3,
+    "GroupBlock_1": 2,
+    "ElectronConfiguration_1": 29,
+    "OxidationStates_2": 18,
+    "StandardState_2": 3,
+    "GroupBlock_2": 3,
+    "ElectronConfiguration_2": 31
+  },
+  "continuous_dim": 56,
+  "output_dim": 2,
+  "cat_embedding_dim": 16,
+  "n_heads": 8,
+  "n_blocks": 6,
+  "d_ff": 128,
+  "dropout_rate": 0.317591428,
+  "transformer_activation": "swish",
+  "mlp_hidden_factors": [
+    2,
+    1
+  ],
+  "mlp_activation": "gelu",
+  "weight_decay": 0.0001,
+  "loss_function": "mse"
+}

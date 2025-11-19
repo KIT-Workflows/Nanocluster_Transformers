@@ -1,0 +1,18 @@
+{
+  "cat_embedding_dim": 16,
+  "d_ff": 128,
+  "dropout_rate": 0.317591428,
+  "mlp_activation": "gelu",
+  "mlp_hidden_factors": [
+    2,
+    1
+  ],
+  "n_blocks": 6,
+  "n_heads": 8,
+  "transformer_activation": "swish",
+  "learning_rate": 0.0061368144,
+  "batch_size": 64,
+  "weight_decay": 0.0052789065,
+  "loss_function": "huber",
+  "epochs": 400
+}
